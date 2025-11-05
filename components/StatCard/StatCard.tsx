@@ -11,25 +11,25 @@ interface StatCardComponentProps {
 const StatCard: React.FC<StatCardComponentProps> = ({ label, value, unit }) => (
   <View style={styles.card}>
     <Text style={styles.label}>{label}</Text>
-    <Text style={styles.value}>
-      {value} {unit}
-    </Text>
+    <Text style={styles.value}>{value}</Text>
+    <Text style={styles.unit}>{unit}</Text>
   </View>
 );
 
 const styles = StyleSheet.create({
   card: {
     backgroundColor: "#F5F5F5",
-    alignItems: "center",
+    alignItems: "flex-start",
     justifyContent: "center",
     borderRadius: 8,
     padding: 16,
     margin: 6,
-    elevation: 2,
+
     width: 110,
   },
   label: { fontSize: 14, color: "#777" },
-  value: { fontSize: 20, fontWeight: "bold", color: "#000" },
+  unit: { fontSize: 14, color: "#000" },
+  value: { fontSize: 35, fontWeight: "bold", color: "#000" },
 });
 
 export default StatCard;
